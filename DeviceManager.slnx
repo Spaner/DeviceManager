@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="DeviceManager.API/DeviceManager.API.csproj" />
+  <Project Path="DeviceManager.DataAccess/DeviceManager.DataAccess.csproj" />
+  <Project Path="DeviceManager.Services/DeviceManager.Services.csproj" />
 </Solution>
